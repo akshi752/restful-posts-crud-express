@@ -1,0 +1,29 @@
+h1{
+    color:maroon;
+
+}
+
+.post{
+    background-color: blanchedalmond;
+    padding:20px;
+}
+h3{
+    font-style:italic;
+    font-size: larger;
+    color:maroon;
+}
+
+.delete:hover{
+   background-color: maroon;
+   color:white;
+}
+.create{
+    background-color: maroon;
+   color:white;
+}
+.content{
+    font-size:larger;
+}
+body{
+    background-color:rgb(245, 238, 238);
+}
